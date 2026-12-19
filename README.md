@@ -171,9 +171,7 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SyedMuhammadQasimSajjad&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" alt="Activity Graph" width="100%" />
-</div>
+
 
 <br/>
 
