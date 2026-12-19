@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:1E3A8A,100:38BDF8&height=240&section=header&text=Syed%20Muhammad%20Qasim%20Sajjad&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Specialist%20%7C%20Java%20OOP%20Programmer%20%7C%20Full-Stack%20Builder&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=240&section=header&text=Syed%20Muhammad%20Qasim%20Sajjad&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Specialist%20%7C%20Java%20OOP%20Programmer%20%7C%20Full-Stack%20Builder&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=800&height=50&lines=Building+clean%2C+scalable+frontend+systems;React+%2B+Tailwind+%7C+Node.js+%7C+Figma;Java+%7C+C%23+%7C+C%2B%2B+%7C+Python+%7C+SQL;Open+for+freelance+%26+collaborations" alt="Typing SVG" />
@@ -34,8 +34,8 @@
       <ul>
         <li>🎓 <b>Education:</b> Computer Science Student</li>
         <li>💡 <b>Core Focus:</b> Responsive, high-performance web interfaces built with React and Tailwind CSS</li>
-        <li>🌱 <b>Currently Sharpening:</b> Full-stack development with Node.js and TypeScript</li>
-        <li>🧪 <b>Also Exploring:</b> Machine learning with Python (KNN, prediction models)</li>
+        <li>🌱 <b>Currently Sharpening:</b> Full-stack development with Next.js, Node.js, and TypeScript</li>
+        <li>🧪 <b>Also Exploring:</b> Machine learning with Python (Pandas, NumPy, scikit-learn, TensorFlow, PyTorch)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -62,6 +62,7 @@
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
     </td>
   </tr>
@@ -74,6 +75,8 @@
       <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -83,6 +86,17 @@
       <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
       <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🤖 Data &amp; ML</b></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -103,11 +117,19 @@
       <img src="https://img.shields.io/badge/Fiverr-1FDB82?style=for-the-badge&logo=fiverr&logoColor=white" />
     </td>
   </tr>
+  <tr>
+    <td valign="top"><b>🚀 Deployment</b></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+    </td>
+  </tr>
 </table>
 
 <div align="center">
   <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,java,cs,cpp,py,flask,django,mysql,postgres,mongodb,figma,git,github,vscode&theme=dark&perline=11" alt="Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,java,cs,cpp,py,flask,django,pandas,numpy,sklearn,tensorflow,pytorch,mysql,postgres,mongodb,firebase,supabase,figma,git,github,vscode,vercel,netlify&theme=dark&perline=11" alt="Skill Icons" />
 </div>
 
 <br/>
@@ -168,10 +190,6 @@
   <img src="https://github-readme-stats.vercel.app/api?username=SyedMuhammadQasimSajjad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" width="49%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedMuhammadQasimSajjad&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38bdf8&text_color=94a3b8&langs_count=8" alt="Top Languages" width="49%" />
 </div>
-
-<br/>
-
-
 
 <br/>
 
